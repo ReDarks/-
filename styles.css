@@ -1,0 +1,190 @@
+:root{
+  --bg:#f7f4ee;
+  --card:#ffffff;
+  --ink:#0f2530;
+  --muted:#4a5b63;
+  --line:rgba(15,37,48,.12);
+  --shadow:0 10px 30px rgba(15,37,48,.08);
+  --radius:16px;
+  --max:980px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+}
+/* Top bar */
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(247,244,238,.86);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+  padding:env(safe-area-inset-top) 0 0;
+}
+.topbar__inner{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:12px 14px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand{min-width:0}
+.brand__title{font-weight:650; font-size:16px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand__sub{font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.iconbtn{
+  width:40px;height:40px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.75);
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+}
+.iconbtn:active{transform:translateY(1px)}
+
+.container{max-width:var(--max); margin:0 auto; padding:18px 14px 70px}
+
+.hero{
+  background:rgba(255,255,255,.55);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:14px;
+  box-shadow:var(--shadow);
+}
+.hero h1{margin:0 0 6px; font-size:20px; letter-spacing:.2px}
+.hero p{margin:0; color:var(--muted); font-size:14px}
+
+.gallery{margin-top:14px; display:flex; flex-direction:column; gap:14px}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.figure{
+  margin:0;
+  position:relative;
+  background:var(--card);
+}
+.figure img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+.figure button{
+  all:unset;
+  cursor:zoom-in;
+  display:block;
+}
+.caption{
+  padding:10px 12px;
+  border-top:1px solid var(--line);
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* Drawer */
+.drawer{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:rgba(0,0,0,.32);
+  display:none;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+.drawer[aria-hidden="false"]{display:block}
+.drawer__panel{
+  position:absolute;
+  right:0; top:0; bottom:0;
+  width:min(86vw, 380px);
+  background:var(--card);
+  border-left:1px solid var(--line);
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.drawer__head{display:flex; align-items:center; justify-content:space-between; gap:10px}
+.drawer__head h2{margin:0; font-size:16px}
+.drawer__list{overflow:auto; padding-right:6px}
+.drawer__item{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  padding:10px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  text-decoration:none;
+  color:inherit;
+  margin-bottom:10px;
+  background:rgba(247,244,238,.55);
+}
+.drawer__item:hover{background:rgba(247,244,238,.8)}
+.drawer__thumb{
+  width:54px;
+  aspect-ratio:4/3;
+  border-radius:10px;
+  object-fit:cover;
+  border:1px solid var(--line);
+}
+.drawer__meta{min-width:0}
+.drawer__title{font-weight:600; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.drawer__subtitle{font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+/* Lightbox */
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:120;
+  display:none;
+  background:rgba(0,0,0,.86);
+  padding:env(safe-area-inset-top) 10px env(safe-area-inset-bottom);
+}
+.lightbox[aria-hidden="false"]{display:grid; grid-template-rows:auto 1fr}
+.lightbox__bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  color:#fff;
+  padding:10px 6px;
+}
+.lightbox__bar .hint{font-size:12px; opacity:.8}
+.lightbox__imgwrap{
+  display:grid;
+  place-items:center;
+  overflow:auto;
+}
+.lightbox__img{
+  max-width:100%;
+  height:auto;
+  display:block;
+  border-radius:14px;
+}
+
+/* Desktop tweaks */
+@media (min-width: 720px){
+  .hero{padding:16px 18px}
+  .hero h1{font-size:22px}
+  .hero p{font-size:14px}
+  .caption{padding:10px 14px}
+}
+
+/* Improve tap targets */
+@media (pointer:coarse){
+  .drawer__item{padding:12px}
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce){
+  *{scroll-behavior:auto !important; transition:none !important; animation:none !important}
+}

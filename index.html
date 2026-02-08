@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Ветеринарный план для овцеводов</title>
+  <meta name="description" content="Ветеринарный план для овцеводов — структурированное руководство по профилактике заболеваний и сохранению здоровья овец." />
+
+  <link rel="preload" href="assets/style.css" as="style" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <button class="icon-btn" type="button" aria-label="Открыть оглавление" id="tocBtn">
+      <span class="icon" aria-hidden="true">☰</span>
+    </button>
+    <div class="brand">
+      <div class="brand__title">Ветплан</div>
+      <div class="brand__sub">для овцеводов</div>
+    </div>
+    <a class="icon-btn" href="#s20" aria-label="В конец">
+      <span class="icon" aria-hidden="true">⇩</span>
+    </a>
+  </header>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" id="drawerBackdrop"></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Оглавление">
+      <div class="drawer__header">
+        <div>
+          <div class="drawer__title">Оглавление</div>
+          <div class="drawer__hint">Нажмите, чтобы перейти к разделу</div>
+        </div>
+        <button class="icon-btn" type="button" aria-label="Закрыть" id="drawerClose">✕</button>
+      </div>
+      <nav class="toc" id="toc"></nav>
+    </div>
+  </aside>
+
+  <main class="page" id="top">
+    <section class="hero" id="s1">
+      <figure class="shot">
+        <img src="assets/img/1_Veterinarnyj-plan-dlya-ovcevodov.png" alt="Ветеринарный план для овцеводов" loading="eager" decoding="async" />
+      </figure>
+      <div class="hero__cta">
+        <a class="btn" href="#s10">Начать</a>
+        <button class="btn btn--ghost" type="button" id="openGallery">Смотреть как галерею</button>
+      </div>
+    </section>
+
+    <section class="stack" id="content">
+      <!-- ВАЖНО: порядок как в макете -->
+      <figure class="shot" id="s2"><img src="assets/img/2_Vazhno-znat.png" alt="Важно знать" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s3"><img src="assets/img/3_Chto-nuzhno-znat-pri-pokupke-ovec.png" alt="Что нужно знать при покупке овец" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s4"><img src="assets/img/4_14-21-den.png" alt="Организация карантина: 14–21 день" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s5"><img src="assets/img/5_Pervichnyj-osmotr-chto-proverit-v-pervye-sutki.png" alt="Первичный осмотр: что проверить в первые сутки" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s6"><img src="assets/img/6_Nablyudenie-v-period-karantina.png" alt="Наблюдение в период карантина" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s7"><img src="assets/img/7_Laboratornaya-diagnostika-kogda-eto-neobhodimo.png" alt="Лабораторная диагностика: когда это необходимо" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s8"><img src="assets/img/8_Perehod-k-dejstviyu.png" alt="Когда начинать плановую профилактику" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s9"><img src="assets/img/9_Sposoby-vvedeniya-preparatov.png" alt="Способы введения препаратов" loading="lazy" decoding="async" /></figure>
+
+      <figure class="shot" id="s10"><img src="assets/img/10_0-10-dnej.png" alt="Период 1: Новорождённые ягнята (0–10 дней)" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s11"><img src="assets/img/11_1-15-mesyaca.png" alt="Период 2: Первая вакцинация ягнят (1–1,5 месяца)" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s12"><img src="assets/img/12_2-25-mesyaca.png" alt="Период 3: Ревакцинация и первая дегельминтизация (2–2,5 месяца)" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s13"><img src="assets/img/13_Period-4-Zashita-ot-parazitov-3-4-mesyaca.png" alt="Период 4: Защита от паразитов (3–4 месяца)" loading="lazy" decoding="async" /></figure>
+
+      <figure class="shot" id="s14"><img src="assets/img/14_Vesennij-period.png" alt="Период 5: Взрослые овцы весной" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s15"><img src="assets/img/15_Period-6-Suyagnye-matki-pered-okotom.png" alt="Период 6: Суяные матки перед окотом" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s16"><img src="assets/img/16_Proizvoditeli.png" alt="Период 7: Бараны-производители" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s17"><img src="assets/img/17_Osennij-period.png" alt="Период 8: Подготовка к зимнему стойловому содержанию" loading="lazy" decoding="async" /></figure>
+
+      <figure class="shot" id="s18"><img src="assets/img/18_Gosudarstvennye-vakcinacii-chto-nuzhno-znat.png" alt="Государственные вакцинации: что нужно знать" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s19"><img src="assets/img/19_Prakticheskie-sovety-dlya-novichkov.png" alt="Практические советы для новичков" loading="lazy" decoding="async" /></figure>
+      <figure class="shot" id="s20"><img src="assets/img/20_Klyuchevye-principy-uspeshnogo-ovcevodstva.png" alt="Ключевые принципы успешного овцеводства" loading="lazy" decoding="async" /></figure>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__title">ЛПХ Клименко</div>
+        <div class="footer__hint">Сайт — статичная страница. Работает как на телефоне, так и на ПК.</div>
+        <div class="footer__actions">
+          <a class="btn btn--ghost" href="#top">Наверх</a>
+          <a class="btn" href="#s10">К периодам</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- полноэкранный просмотр -->
+  <dialog class="viewer" id="viewer">
+    <button class="viewer__close" type="button" aria-label="Закрыть" id="viewerClose">✕</button>
+    <img id="viewerImg" alt="" />
+  </dialog>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
